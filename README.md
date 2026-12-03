@@ -4,6 +4,8 @@
 
 ![Simultaneo: Simultaneous translator: speak, replay, big screen, phrasebook](docs/screenshot-simultaneo-en.png)
 
+![Simultaneo demo: speak, big screen, phrasebook, history — step by step](docs/demo-simultaneo-en.gif)
+
 Web app, your **offline simultaneous translator**: talk into the mic, replay it loud, show it big-screen to your interlocutor — 6 languages, travel phrasebook with 30 essential phrases, optional online auto-translation. 100% offline without setup (all data on your device). Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
