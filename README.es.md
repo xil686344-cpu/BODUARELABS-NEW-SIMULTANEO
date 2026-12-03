@@ -4,6 +4,8 @@
 
 ![Simultaneo: Traductor simultáneo: habla, relee, pantalla grande, frases](docs/screenshot-simultaneo-es.png)
 
+![Demo Simultaneo: habla, pantalla grande, frases, historial — paso a paso](docs/demo-simultaneo-es.gif)
+
 Web app, tu **traductor simultáneo sin conexión**: habla al micrófono, reléelo en voz alta, muéstralo en pantalla grande a tu interlocutor — 6 idiomas, frases de viaje con 30 frases esenciales, traducción automática online opcional. 100% offline sin ajustes. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
