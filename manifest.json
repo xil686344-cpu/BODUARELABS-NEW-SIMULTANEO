@@ -1,0 +1,15 @@
+{
+ "name": "★ Simultaneo",
+ "short_name": "Simultaneo",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#B35400",
+ "theme_color": "#B35400",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
