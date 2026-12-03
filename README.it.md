@@ -4,6 +4,8 @@
 
 ![Simultaneo: Traduttore simultaneo: parla, rileggi, maxi-schermo, frasario](docs/screenshot-simultaneo-it.png)
 
+![Demo Simultaneo: parla, schermo grande, frasario, storico — passo passo](docs/demo-simultaneo-it.gif)
+
 Web app, **traduttore simultaneo offline**: parla nel microfono, rileggi a voce alta, mostra a maxi-schermo al tuo interlocutore — 6 lingue, frasario viaggio con 30 frasi essenziali, traduzione automatica online opzionale. 100% offline senza setup (tutto sul tuo dispositivo). Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
