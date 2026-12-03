@@ -4,6 +4,8 @@
 
 ![Simultaneo: Simultanübersetzer: sprechen, vorlesen, Großbildschirm, Phrasen](docs/screenshot-simultaneo-de.png)
 
+![Simultaneo-Demo: sprechen, Bildschirm, Phrasen, Verlauf — Schritt für Schritt](docs/demo-simultaneo-de.gif)
+
 Web-App, dein **Offline-Simultanübersetzer**: sprich ins Mikro, lies laut vor, zeige es groß deinem Gegenüber — 6 Sprachen, Reisephrasen mit 30 essenziellen Sätzen, optionale Online-Autoübersetzung. 100% offline ohne Setup. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
