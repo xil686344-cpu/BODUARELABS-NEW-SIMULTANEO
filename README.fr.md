@@ -4,6 +4,8 @@
 
 ![Simultaneo: Traducteur simultané : parle, relis, grand écran, phrases](docs/screenshot-simultaneo-fr.png)
 
+![Démo Simultaneo : parlez, grand écran, phrases, historique — pas à pas](docs/demo-simultaneo-fr.gif)
+
 Web app, ton **traducteur simultané hors-ligne** : parle au micro, relis à voix haute, montre en grand écran à ton interlocuteur — 6 langues, phrases de voyage avec 30 phrases essentielles, traduction auto online en option. 100% hors-ligne sans réglages. Tourne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
